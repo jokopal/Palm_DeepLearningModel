@@ -1,0 +1,5 @@
+train: /content/drive/MyDrive/1_healthy/1_dataset/train/images
+val: /content/drive/MyDrive/1_healthy/1_dataset/valid/images
+test: /content/drive/MyDrive/1_healthy/1_dataset/test/images
+nc: 2
+names: ['Healthy', 'Unhealthy']

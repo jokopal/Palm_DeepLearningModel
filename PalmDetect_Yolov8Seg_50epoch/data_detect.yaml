@@ -1,0 +1,6 @@
+path: /content/drive/MyDrive/database
+train: images/train
+val: images/val
+names:
+  0: Palm
+  1: Tree
